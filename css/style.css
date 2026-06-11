@@ -1,0 +1,99 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --paper: #f4efe6;
+  --ink: #26334a;
+}
+
+html, body { height: 100%; }
+
+body {
+  background: #131a2b;
+  overflow: hidden;
+  font-family: "Noto Serif TC", "PingFang TC", serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#wall {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+/* ===== HUD:展場模擬用,正式展出時隱藏 ===== */
+.wordmark {
+  position: fixed;
+  top: 2.2rem;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: rgba(244, 239, 230, 0.85);
+  pointer-events: none;
+  animation: fade-in 2.5s ease both 0.8s;
+}
+
+.wordmark .kicker {
+  font-family: "Cormorant Garamond", "Noto Serif TC", serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.5em;
+  padding-left: 0.5em;
+  opacity: 0.65;
+}
+
+.wordmark h1 {
+  margin-top: 0.5rem;
+  font-weight: 300;
+  font-size: clamp(1.4rem, 3.2vw, 2.1rem);
+  letter-spacing: 0.85em;
+  padding-left: 0.85em;
+}
+
+.hud {
+  position: fixed;
+  bottom: 1.8rem;
+  left: 0;
+  right: 0;
+  text-align: center;
+  pointer-events: none;
+  animation: fade-in 2.5s ease both 1.6s;
+}
+
+.hint {
+  font-weight: 200;
+  font-size: 0.74rem;
+  letter-spacing: 0.32em;
+  padding-left: 0.32em;
+  color: rgba(244, 239, 230, 0.55);
+}
+
+.audio-toggle {
+  position: fixed;
+  right: 1.6rem;
+  bottom: 1.5rem;
+  padding: 0.45em 1.1em;
+  background: transparent;
+  border: 1px solid rgba(244, 239, 230, 0.35);
+  border-radius: 999px;
+  color: rgba(244, 239, 230, 0.7);
+  font-family: inherit;
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  cursor: pointer;
+  transition: border-color 0.4s, color 0.4s;
+  animation: fade-in 2.5s ease both 2.2s;
+}
+
+.audio-toggle:hover,
+.audio-toggle[aria-pressed="true"] {
+  border-color: rgba(244, 239, 230, 0.8);
+  color: rgba(244, 239, 230, 0.95);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}

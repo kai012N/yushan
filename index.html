@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>雲海之上 — 畫家畫玉山 互動牆模擬</title>
+  <meta name="description" content="展場互動裝置的視覺模擬:玉山日出、流動雲海。走過,雲霧讓路;作畫,墨線化鳥;觸碰,杜鵑綻放。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Noto+Serif+TC:wght@200;300;400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="wall"></canvas>
+
+  <header class="wordmark">
+    <p class="kicker">畫家畫玉山 · 互動裝置模擬</p>
+    <h1>雲海之上</h1>
+  </header>
+
+  <footer class="hud">
+    <p class="hint">移動 = 走過雲海 · 拖曳 = 以指作畫 · 點擊 = 觸碰山靈</p>
+  </footer>
+
+  <button id="audio-toggle" class="audio-toggle" aria-pressed="false">音 · OFF</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
